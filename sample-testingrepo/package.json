@@ -8,8 +8,8 @@
     "test": "npx --no-install cs-setup check-hooks 2>/dev/null || true && jest",
     "lint": "eslint src/**",
     "prepare": "husky || true",
-    "test:smoke": "jest",
-    "test:newman": "node tests/run-newman-cloud.js",
+    "test:smoke": "jest --coverage --coverageReporters=lcov text",
+    "test:newman": "node tests/run-newman-cloud.mjs",
     "test:all": "npm run test:smoke && npm run test:newman"
   },
   "dependencies": {
